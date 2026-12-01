@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django — Главная страничка</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="card">
+        <h1>Hello, World!</h1>
+        <div class="day-badge">Сегодня: {{ current_day }}</div>
+        <p class="quote">«{{ random_quote }}»</p>
+    </div>
+</body>
+</html>
